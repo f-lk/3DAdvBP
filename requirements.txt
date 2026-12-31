@@ -1,0 +1,4 @@
+numpy>=1.26,<3
+torch>=2.6
+# MN10 and SN16 PointConv, including when it votes in the detector pool
+open3d>=0.19
